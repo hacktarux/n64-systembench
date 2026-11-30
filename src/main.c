@@ -1547,8 +1547,8 @@ int main(void)
         { bench_piior, "PI I/O R",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(144) },
         { bench_piiow, "PI I/O W",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(134) },
 
-        { bench_piior_dom2, "PI I/O R DOM2",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(808) },
-        { bench_piiow_dom2, "PI I/O W DOM2",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(800) },
+        { bench_piior_dom2, "PI I/O R DOM2",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(70) },
+        { bench_piiow_dom2, "PI I/O W DOM2",   4,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(68) },
 
         { bench_sidmaw_ram, "SI DMA W RAM",  64,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(4065) },
         { bench_sidmaw_rom, "SI DMA W ROM",  64,   UNIT_BYTES, CYCLE_RCP,  XCYCLE_FROM_RCP(2144) },
